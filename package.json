@@ -21,7 +21,7 @@
     "astro": "^7.3.5"
   },
   "devDependencies": {
-    "playwright": "^1.63.0",
+    "playwright": "^1.64.0",
     "puppeteer": "^25.12.0"
   },
   "oresLint": {
