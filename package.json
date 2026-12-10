@@ -22,7 +22,7 @@
     "gsap": "3.15.1"
   },
   "devDependencies": {
-    "playwright": "^1.65.1",
+    "playwright": "^1.65.2",
     "puppeteer": "^25.17.0"
   },
   "oresLint": {
